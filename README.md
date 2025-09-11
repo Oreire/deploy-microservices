@@ -41,6 +41,4 @@ Upon completion, the application will:
 - Updated frontend code with live API endpoints
 - Functional UI demonstrating product selection, dealer listing, and price comparison
 
----
 
-Would you like this adapted into a CV bullet point, GitHub README, or portfolio summary next?
